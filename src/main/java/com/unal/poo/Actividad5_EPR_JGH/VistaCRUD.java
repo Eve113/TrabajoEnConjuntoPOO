@@ -117,7 +117,6 @@ public class VistaCRUD extends JFrame {
 
         add(scroll, BorderLayout.CENTER);
         
-        cargarTabla();
 
         eventos();
           
@@ -234,7 +233,7 @@ public class VistaCRUD extends JFrame {
 
         
         btnMostrar.addActionListener(e -> {
-
+            
             cargarTabla();
 
         });
